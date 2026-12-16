@@ -36,6 +36,10 @@
     "mongodb.plugin": {
       "URI": "https://github.com/MADS-NET/mongodb_plugin",
       "type": "plugin"
+    },
+    "lua.plugin": {
+      "URI": "https://github.com/MADS-NET/lua_plugin",
+      "type": "plugin"
     }
   }
 }
